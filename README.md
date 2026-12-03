@@ -1,10 +1,18 @@
-# Hola, soy José Francisco Torres Blanquel
+<p align="center">
+  <img src="assets/header.jpg" alt="José Francisco Torres Blanquel · Datos, BI y desarrollo web" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://wiberhase.github.io"><img src="https://img.shields.io/badge/Portafolio-wiberhase.github.io-0D9488?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portafolio"></a>
+  <a href="https://www.linkedin.com/in/josefranciscotorresblanquel/"><img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:josefranciscotorresblanquel@gmail.com"><img src="https://img.shields.io/badge/Correo-Contacto-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"></a>
+</p>
+
+### Sobre mí
 
 **Estudiante de Ingeniería en Tecnologías de la Información (UPVT)** · Datos, BI y desarrollo web · Toluca, Estado de México
 
 Busco mi **estadía profesional a partir de enero de 2027** en análisis de datos, inteligencia de negocios o desarrollo de software.
-
-[Portafolio](https://wiberhase.github.io) · [LinkedIn](https://www.linkedin.com/in/josefranciscotorresblanquel/) · josefranciscotorresblanquel@gmail.com
 
 ---
 
