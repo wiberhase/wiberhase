@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="José Francisco Torres Blanquel. Analizo datos y automatizo procesos. Estadía desde enero de 2027, Toluca">
+<rect width="1200" height="420" rx="20" fill="#0B2140"/>
+<g font-family="Segoe UI,-apple-system,Helvetica,Arial,sans-serif">
+<text x="60" y="92" font-size="25" font-weight="600" fill="#C9D7EA">José Francisco Torres Blanquel</text>
+<text x="60" y="172" font-size="60" font-weight="700" fill="#fff">Analizo datos y</text>
+<text x="60" y="240" font-size="60" font-weight="700" fill="#fff">automatizo procesos</text>
+<rect x="60" y="278" width="452" height="50" rx="25" fill="#2DD4BF"/>
+<text x="286" y="311" font-size="22" font-weight="700" fill="#06241F" text-anchor="middle">Estadía desde enero de 2027 · Toluca</text>
+<rect x="780" y="66" width="364" height="296" rx="16" fill="#12315C"/>
+<text x="816" y="112" font-size="21" font-weight="700" fill="#fff">Incidencias de tráfico</text>
+<text x="816" y="140" font-size="16" fill="#C9D7EA">En 48 horas. Proyecto en equipo</text>
+<text x="816" y="190" font-size="17" fill="#C9D7EA">Montaña</text><rect x="908" y="172" width="172" height="25" rx="5" fill="#2DD4BF"/><text x="1090" y="191" font-size="17" font-weight="600" fill="#fff">86</text><text x="816" y="236" font-size="17" fill="#C9D7EA">Invierno</text><rect x="908" y="218" width="60" height="25" rx="5" fill="#5B7FA8"/><text x="978" y="237" font-size="17" font-weight="600" fill="#fff">30</text><text x="816" y="282" font-size="17" fill="#C9D7EA">Obras</text><rect x="908" y="264" width="26" height="25" rx="5" fill="#5B7FA8"/><text x="944" y="283" font-size="17" font-weight="600" fill="#fff">13</text><text x="816" y="328" font-size="17" fill="#C9D7EA">Eventos</text><rect x="908" y="310" width="22" height="25" rx="5" fill="#5B7FA8"/><text x="940" y="329" font-size="17" font-weight="600" fill="#fff">11</text>
+</g>
+</svg>
