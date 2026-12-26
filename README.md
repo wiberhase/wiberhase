@@ -1,66 +1,84 @@
-<p align="center">
-  <img src="assets/header.jpg" alt="José Francisco Torres Blanquel · Datos, BI y desarrollo web" width="100%">
-</p>
+<a href="https://wiberhase.github.io/"><img src="assets/portada.svg" alt="José Francisco Torres Blanquel. Analizo datos y automatizo procesos. Estadía desde enero de 2027, Toluca" width="100%"></a>
 
-<p align="center">
-  <a href="https://wiberhase.github.io"><img src="https://img.shields.io/badge/Portafolio-wiberhase.github.io-0D9488?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portafolio"></a>
-  <a href="https://www.linkedin.com/in/josefranciscotorresblanquel/"><img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:josefranciscotorresblanquel@gmail.com"><img src="https://img.shields.io/badge/Correo-Contacto-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"></a>
-</p>
+Soy estudiante de Ingeniería en Tecnologías de la Información en la UPVT, en Toluca. Desarrollo sistemas web con Laravel y React, hago tableros en Power BI y armo redes seguras. También uso inteligencia artificial para agilizar procesos.
 
-### Sobre mí
+**Busco mi estadía a partir de enero de 2027 en Toluca, Lerma o Metepec.**
 
-**Estudiante de Ingeniería en Tecnologías de la Información (UPVT)** · Datos, BI y desarrollo web · Toluca, Estado de México
+[Ver portafolio](https://wiberhase.github.io/) · [Descargar CV](https://wiberhase.github.io/CV_Jose_Francisco_Torres_Blanquel.pdf) · [LinkedIn](https://www.linkedin.com/in/josefranciscotorresblanquel/) · [josefranciscotorresblanquel@gmail.com](mailto:josefranciscotorresblanquel@gmail.com)
 
-Busco mi **estadía profesional a partir de enero de 2027** en análisis de datos, inteligencia de negocios o desarrollo de software.
+## Proyectos
 
----
+### Mesa de ayuda con inteligencia artificial
 
-### Tecnologías
+Un asistente conversa con el cliente, entiende el problema y genera el ticket sin que nadie lo capture a mano. Cada ticket nuevo avisa al equipo por Telegram.
 
-**Datos y BI**
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Talend](https://img.shields.io/badge/Talend_ETL-FF6D70?style=flat&logo=talend&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+PHP, MySQL, API de Gemini, API de Telegram, JavaScript
 
-**Desarrollo**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Angular](https://img.shields.io/badge/Ionic_%2F_Angular-3880FF?style=flat&logo=ionic&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat&logo=capacitor&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
-![Odoo](https://img.shields.io/badge/Odoo_18-714B67?style=flat&logo=odoo&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+<a href="https://wiberhase.github.io/#proyectos"><img src="https://wiberhase.github.io/soporte.avif?v=2" alt="Mesa de ayuda: conversación con el asistente y lista de tickets, con datos de ejemplo" width="100%"></a>
 
----
+### Sistema para una papelería
 
-### Proyectos destacados
+El cliente arma su cotización en la tienda web y recibe un folio. En el mostrador se busca el folio, se cobra y la venta queda registrada en la caja.
 
-| Proyecto | Qué hace | Tecnologías |
-|---|---|---|
-| [FruitSense](https://github.com/wiberhase/fruitsense-web) | Mide la maduración del jitomate con un ESP32 y un sensor de color. Incluye una PWA y una [app Android](https://github.com/wiberhase/fruitsense-app) para ver lecturas, calibrar el sensor y clasificar cada jitomate. | ESP32, PHP, MySQL, PWA, Capacitor |
-| [Sistema de papelería](https://github.com/wiberhase/backend-papeleria) | Catálogo de productos por categoría, cotizaciones e inicio de sesión. API REST en Laravel y [frontend en React](https://github.com/wiberhase/frontend-papeleria). | Laravel, Sanctum, React, MUI |
-| [Sazón al Toque](https://github.com/wiberhase/sazon-al-toque) | App móvil de comida con vistas para cliente y vendedor y catálogo de platillos. | Ionic, Angular, Capacitor |
-| [Carrito de compras](https://github.com/wiberhase/Carrito-de-comparas-Laravel) | Tienda en línea con carrito, checkout y paneles para vendedor, operador y administrador. | Laravel, Blade, Alpine.js |
-| [Biblioteca](https://github.com/wiberhase/biblioteca) | Préstamo de libros con autenticación, roles y panel de control. | Laravel 12, Breeze, Tailwind CSS |
-| Data warehouse de tráfico *(académico)* | ETL con Talend, modelo estrella en SQL Server (1 tabla de hechos y 7 dimensiones) y tableros en Power BI con datos abiertos. | Talend, SQL Server, Power BI |
-| ERP con Odoo *(académico)* | Configuración de inventario, compras, ventas, facturación y empleados para un caso práctico. | Odoo 18, PostgreSQL |
+React, TypeScript, Laravel, MySQL · [Código de la API](https://github.com/wiberhase/backend-papeleria) · [Código de la tienda](https://github.com/wiberhase/frontend-papeleria)
 
----
+<a href="https://github.com/wiberhase/backend-papeleria"><img src="https://wiberhase.github.io/papeleria.avif?v=2" alt="Punto de venta de la papelería con productos, folio de cotización y total a cobrar" width="100%"></a>
 
-### Experiencia
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- **Estancia profesional II · UAEMéx** (ene–abr 2026): nueva versión del sistema web de préstamo de materiales para docentes con Laravel y MySQL (MVC).
-- **Estancia profesional I · UAEMéx** (ene–abr 2025): primera versión del sistema con HTML, CSS, JavaScript, PHP y MySQL.
+### Red que detecta y bloquea ataques
 
-### Certificaciones
+Laboratorio en GNS3 para publicar una aplicación web de forma segura. Simulé una inyección SQL y el sistema bloqueó al equipo atacante.
 
-- [AWS Academy Graduate – Cloud Foundations](https://www.credly.com/badges/b4459989-3584-4161-92d8-4454ed2c3100)
-- [AWS Academy Graduate – Cloud Security Foundations](https://www.credly.com/badges/93f406a9-aee1-4dda-a78b-f2d3b6e72a85)
+GNS3, pfSense, Suricata, HAProxy, Docker
+
+<img src="assets/red.svg" alt="Topología de la red con firewall, DMZ e intranet" width="100%">
+
+</td>
+<td width="50%" valign="top">
+
+### ¿Dónde ubicar una flota de grúas?
+
+Proyecto en equipo de 3 personas. Con datos abiertos de tráfico identificamos las zonas y causas con más incidencias.
+
+SQL Server, Talend, Power BI
+
+<img src="assets/gruas.svg" alt="Modelo estrella con la tabla de incidencias y sus 7 dimensiones" width="100%">
+
+</td>
+</tr>
+</table>
+
+### Más proyectos
+
+- [FruitSense](https://github.com/wiberhase/fruitsense-web): mide la maduración del jitomate con un ESP32 y un sensor de color. También tiene [app para Android](https://github.com/wiberhase/fruitsense-app).
+- [Tienda en línea](https://github.com/wiberhase/Carrito-de-comparas-Laravel): carrito, proceso de compra y paneles para vendedor, operador y administrador, con Laravel.
+- [Biblioteca](https://github.com/wiberhase/biblioteca): catálogo en línea con roles y panel de administración, con Laravel. Proyecto en equipo.
+- [Sazón al Toque](https://github.com/wiberhase/sazon-al-toque): app móvil de pedidos de comida, con Ionic y Angular.
+
+## Experiencia
+
+**Desarrollador web, Estancia II** · UAEMéx, enero a abril de 2026<br>
+Pasé el sistema de préstamo de materiales para docentes a Laravel y MySQL.
+
+**Desarrollador web, Estancia I** · UAEMéx, enero a abril de 2025<br>
+Desarrollé la primera versión con PHP, JavaScript y MySQL.
+
+**Ingeniería en Tecnologías de la Información** · UPVT, promedio de 8.5<br>
+Materias concluidas. Solo me falta la estadía.
+
+## Herramientas
+
+| | |
+|---|---|
+| **Datos** | Power BI, SQL Server, MySQL, Talend, Excel, Power Query |
+| **Desarrollo** | PHP, Laravel, JavaScript, React, Java, Python, API REST |
+| **Redes y sistemas** | Cisco, pfSense, HAProxy, Docker, Linux, Windows, Git |
+
+## Certificaciones
+
+- [Google: Datos, datos, en todas partes](https://www.coursera.org/account/accomplishments/verify/T4USTNK89FDG)
+- [AWS Academy: Cloud Foundations](https://www.credly.com/badges/b4459989-3584-4161-92d8-4454ed2c3100)
+- [AWS Academy: Cloud Security Foundations](https://www.credly.com/badges/93f406a9-aee1-4dda-a78b-f2d3b6e72a85)
