@@ -4,7 +4,47 @@ Soy estudiante de Ingeniería en Tecnologías de la Información en la UPVT, en 
 
 **Busco mi estadía a partir de enero de 2027 en Toluca, Lerma o Metepec.**
 
-[Ver portafolio](https://wiberhase.github.io/) · [Descargar CV](https://wiberhase.github.io/CV_Jose_Francisco_Torres_Blanquel.pdf) · [LinkedIn](https://www.linkedin.com/in/josefranciscotorresblanquel/) · [josefranciscotorresblanquel@gmail.com](mailto:josefranciscotorresblanquel@gmail.com)
+<p align="center">
+  <a href="https://wiberhase.github.io"><img src="https://img.shields.io/badge/Portafolio-wiberhase.github.io-0D9488?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portafolio"></a>
+  <a href="https://wiberhase.github.io/CV_Jose_Francisco_Torres_Blanquel.pdf"><img src="https://img.shields.io/badge/CV-Descargar-12315C?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV"></a>
+  <a href="https://www.linkedin.com/in/josefranciscotorresblanquel/"><img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:josefranciscotorresblanquel@gmail.com"><img src="https://img.shields.io/badge/Correo-Contacto-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"></a>
+</p>
+
+## Tecnologías
+
+**Datos y BI**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Talend ETL](https://img.shields.io/badge/Talend_ETL-FF6D70?style=flat&logo=talend&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+
+**Desarrollo**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Ionic / Angular](https://img.shields.io/badge/Ionic_%2F_Angular-3880FF?style=flat&logo=ionic&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat&logo=capacitor&logoColor=white)
+![Java](https://img.shields.io/badge/Java-E76F00?style=flat&logo=openjdk&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
+![Odoo 18](https://img.shields.io/badge/Odoo_18-714B67?style=flat&logo=odoo&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+**Redes y sistemas**
+
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat&logo=cisco&logoColor=white)
+![pfSense](https://img.shields.io/badge/pfSense-212121?style=flat&logo=pfsense&logoColor=white)
+![HAProxy](https://img.shields.io/badge/HAProxy-106DA9?style=flat&logo=haproxy&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![GNS3](https://img.shields.io/badge/GNS3-0B7A70?style=flat&logo=gns3&logoColor=white)
 
 ## Proyectos
 
@@ -68,14 +108,6 @@ Desarrollé la primera versión con PHP, JavaScript y MySQL.
 
 **Ingeniería en Tecnologías de la Información** · UPVT, promedio de 8.5<br>
 Materias concluidas. Solo me falta la estadía.
-
-## Herramientas
-
-| | |
-|---|---|
-| **Datos** | Power BI, SQL Server, MySQL, Talend, Excel, Power Query |
-| **Desarrollo** | PHP, Laravel, JavaScript, React, Java, Python, API REST |
-| **Redes y sistemas** | Cisco, pfSense, HAProxy, Docker, Linux, Windows, Git |
 
 ## Certificaciones
 
